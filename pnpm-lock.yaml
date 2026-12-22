@@ -10,8 +10,8 @@ catalogs:
       specifier: 26.0.2
       version: 26.0.2
     '@types/bun':
-      specifier: 1.4.5
-      version: 1.4.5
+      specifier: 1.5.0
+      version: 1.5.0
     oxfmt:
       specifier: 0.82.0
       version: 0.82.0
@@ -65,7 +65,7 @@ importers:
         version: 26.0.2
       '@types/bun':
         specifier: 'catalog:'
-        version: 1.4.5
+        version: 1.5.0
       oxfmt:
         specifier: 'catalog:'
         version: 0.82.0
@@ -93,7 +93,7 @@ importers:
         version: 26.0.2
       '@types/bun':
         specifier: 'catalog:'
-        version: 1.4.5
+        version: 1.5.0
       oxfmt:
         specifier: 'catalog:'
         version: 0.82.0
@@ -121,7 +121,7 @@ importers:
         version: 26.0.2
       '@types/bun':
         specifier: 'catalog:'
-        version: 1.4.5
+        version: 1.5.0
       oxfmt:
         specifier: 'catalog:'
         version: 0.82.0
@@ -142,7 +142,7 @@ importers:
         version: 26.0.2
       '@types/bun':
         specifier: 'catalog:'
-        version: 1.4.5
+        version: 1.5.0
       oxfmt:
         specifier: 'catalog:'
         version: 0.82.0
@@ -551,8 +551,8 @@ packages:
   '@tsconfig/node26@26.0.2':
     resolution: {integrity: sha512-RIBSoNGQxUQ8r4hSrEzS6TrUneoKaCuX6BjL4zF3wqttGq2w06zCea4d8P1gRvM/HZyDT1FQJ8trZSyy/63oMg==}
 
-  '@types/bun@1.4.5':
-    resolution: {integrity: sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q==}
+  '@types/bun@1.5.0':
+    resolution: {integrity: sha512-0M9ZFP/obsQnRCvch2JAtu4i4NOCs3Joij6C/vIeAnAql2Af90NZbgrFIOY/5KCZPQ0ModYyEfF6iCD95zsawQ==}
 
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
@@ -685,8 +685,8 @@ packages:
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     hasBin: true
 
-  bun-types@1.4.5:
-    resolution: {integrity: sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg==}
+  bun-types@1.5.0:
+    resolution: {integrity: sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w==}
 
   cac@7.1.1:
     resolution: {integrity: sha512-8zc+h51HxpodKsA7L4PpBNd+9qlrfuUcyUDE5a793BJfN4NZgwk7v9NmrY3ptZ+Sk0+ToigxSzkb47AsEgyizw==}
@@ -1201,9 +1201,9 @@ snapshots:
 
   '@tsconfig/node26@26.0.2': {}
 
-  '@types/bun@1.4.5':
+  '@types/bun@1.5.0':
     dependencies:
-      bun-types: 1.4.5
+      bun-types: 1.5.0
 
   '@types/node@26.6.12':
     dependencies:
@@ -1283,7 +1283,7 @@ snapshots:
       verkit: 0.4.1
       yaml: 2.9.1
 
-  bun-types@1.4.5:
+  bun-types@1.5.0:
     dependencies:
       '@types/node': 26.6.12
       undici-types: 8.14.1
